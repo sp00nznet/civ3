@@ -14,8 +14,7 @@ Sped up 5x.*
 
 Built on the [pcrecomp](https://github.com/sp00nznet/pcrecomp) toolchain and
 following its shared house style (layout, CLI, harness, headless mode). It sits
-next to [civ](https://github.com/sp00nznet/civ) (the 1991 original) and
-civ2 in the same collection.
+next to [civ](https://github.com/sp00nznet/civ) (the 1991 original).
 
 **This is an unofficial fan project, not affiliated with Firaxis Games or
 Take-Two Interactive.** No game files are in this repository, and neither is
